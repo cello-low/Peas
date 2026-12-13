@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dxhik7rakwjsi" path="res://scenes/player.tscn" id="2_djuqw"]
 [ext_resource type="Texture2D" uid="uid://dfmwm2hjinsvh" path="res://assets/Images/TileMap/Checkpoint (Flag Idle)(64x64).png" id="5_ifky7"]
 [ext_resource type="PackedScene" uid="uid://c5l7uj1mkuq5t" path="res://scenes/ice_blob.tscn" id="5_ylpj7"]
-[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://enemy_ice_skin.tres" id="6_a4rx7"]
-[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="7_v6sju"]
+[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://assets/Images/skins/enemy_ice_skin.tres" id="6_a4rx7"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://assets/Images/skins/enemy_fire_skin.tres" id="7_v6sju"]
 [ext_resource type="AudioStream" uid="uid://bdoidx1ydf7fn" path="res://assets/sounds/level2Music.wav" id="7_ylpj7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ar5rt"]

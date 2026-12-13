@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://canafecujgd43"]
 
-[ext_resource type="Texture2D" uid="uid://c4j37ghyq0d5f" path="res://assets/Images/background/Blue.png" id="1_eh24d"]
+[ext_resource type="Texture2D" uid="uid://bc5vdnli42kak" path="res://assets/Images/background/level4Background.png" id="1_eh24d"]
 [ext_resource type="Texture2D" uid="uid://b2euaq3ntithr" path="res://assets/Images/TileMap/Terrain (16x16).png" id="2_mvrs0"]
 [ext_resource type="PackedScene" uid="uid://dxhik7rakwjsi" path="res://scenes/player.tscn" id="3_j41po"]
 [ext_resource type="AudioStream" uid="uid://df62mbw54gg6e" path="res://assets/sounds/realLevel4Music.wav" id="5_eh24d"]
@@ -299,6 +299,7 @@ scale = Vector2(3, 3)
 texture_filter = 1
 offset_right = 174.66667
 offset_bottom = 319.0
+scale = Vector2(0.33, 0.33)
 texture = ExtResource("1_eh24d")
 stretch_mode = 1
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c5l7uj1mkuq5t"]
 
 [ext_resource type="Script" uid="uid://d1p0401fvuwnr" path="res://scripts/ice_blob.gd" id="1_mn0d3"]
-[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="2_mn0d3"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://assets/Images/skins/enemy_fire_skin.tres" id="2_mn0d3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aqw7b"]
 size = Vector2(36, 41)

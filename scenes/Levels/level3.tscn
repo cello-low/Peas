@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://ulg6jgnj57wa"]
 
-[ext_resource type="Texture2D" uid="uid://c4j37ghyq0d5f" path="res://assets/Images/background/Blue.png" id="1_2iout"]
+[ext_resource type="Texture2D" uid="uid://beo6wnisdqupw" path="res://assets/Images/background/level3Background.png" id="1_55lrb"]
 [ext_resource type="Texture2D" uid="uid://cn1r6frwtnavf" path="res://assets/Images/TileMap/BlueTerrain (16x16).png" id="2_2iout"]
 [ext_resource type="PackedScene" uid="uid://dxhik7rakwjsi" path="res://scenes/player.tscn" id="3_55lrb"]
 [ext_resource type="PackedScene" uid="uid://c5l7uj1mkuq5t" path="res://scenes/ice_blob.tscn" id="4_2iout"]
-[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://enemy_ice_skin.tres" id="5_55lrb"]
+[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://assets/Images/skins/enemy_ice_skin.tres" id="5_55lrb"]
 [ext_resource type="Texture2D" uid="uid://dfmwm2hjinsvh" path="res://assets/Images/TileMap/Checkpoint (Flag Idle)(64x64).png" id="5_mdtll"]
 [ext_resource type="AudioStream" uid="uid://d1t2tihxwtj2k" path="res://assets/sounds/level6Music.wav" id="6_2iout"]
-[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="6_cpagj"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://assets/Images/skins/enemy_fire_skin.tres" id="6_cpagj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c3r25"]
 texture = ExtResource("2_2iout")
@@ -264,7 +264,8 @@ scale = Vector2(3, 3)
 texture_filter = 1
 offset_right = 174.66667
 offset_bottom = 319.0
-texture = ExtResource("1_2iout")
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("1_55lrb")
 stretch_mode = 1
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=2143553385]
@@ -302,7 +303,7 @@ frame = 5
 frame_progress = 0.8971935
 
 [node name="Exit" type="Area2D" parent="." unique_id=773462262]
-position = Vector2(53.666656, 262.00003)
+position = Vector2(152.33333, 36.666664)
 scale = Vector2(0.92266434, 1.1487725)
 metadata/_edit_group_ = true
 

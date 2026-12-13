@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://w8cr8nehfj82"]
 
-[ext_resource type="Texture2D" uid="uid://c4j37ghyq0d5f" path="res://assets/Images/background/Blue.png" id="1_yqxw3"]
+[ext_resource type="Texture2D" uid="uid://djoxcl8tyjtii" path="res://assets/Images/background/level6Background.png" id="1_aooxs"]
 [ext_resource type="Texture2D" uid="uid://b2euaq3ntithr" path="res://assets/Images/TileMap/Terrain (16x16).png" id="2_yilmd"]
 [ext_resource type="PackedScene" uid="uid://dxhik7rakwjsi" path="res://scenes/player.tscn" id="3_aooxs"]
 [ext_resource type="PackedScene" uid="uid://c5l7uj1mkuq5t" path="res://scenes/ice_blob.tscn" id="4_aooxs"]
 [ext_resource type="Texture2D" uid="uid://dfmwm2hjinsvh" path="res://assets/Images/TileMap/Checkpoint (Flag Idle)(64x64).png" id="5_b581i"]
-[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://enemy_ice_skin.tres" id="5_d2yqt"]
+[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://assets/Images/skins/enemy_ice_skin.tres" id="5_d2yqt"]
 [ext_resource type="AudioStream" uid="uid://xhyt61pt1bgu" path="res://assets/sounds/realLevel6Music.wav" id="5_r2wy2"]
-[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="6_b581i"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://assets/Images/skins/enemy_fire_skin.tres" id="6_b581i"]
 [ext_resource type="PackedScene" uid="uid://dmfb6ocak5gmv" path="res://scenes/moving_platform.tscn" id="7_0eqaj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q3auo"]
@@ -302,7 +302,8 @@ scale = Vector2(3, 3)
 texture_filter = 1
 offset_right = 174.66667
 offset_bottom = 319.0
-texture = ExtResource("1_yqxw3")
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("1_aooxs")
 stretch_mode = 1
 metadata/_edit_use_anchors_ = true
 
