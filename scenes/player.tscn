@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dxhik7rakwjsi"]
+
+[ext_resource type="Script" uid="uid://4hxuin6vejnw" path="res://scripts/player.gd" id="1_dqkch"]
+[ext_resource type="SpriteFrames" uid="uid://bgl3jybq4teoi" path="res://player_skin_1.tres" id="2_tuyoq"]
+[ext_resource type="SpriteFrames" uid="uid://dnwx2v6s2o42n" path="res://player_skin_2.tres" id="3_fjrip"]
+[ext_resource type="AudioStream" uid="uid://dpypckdreslok" path="res://assets/sounds/jump.wav" id="4_fjrip"]
+[ext_resource type="SpriteFrames" uid="uid://b1kpfx5tla40l" path="res://player_skin_3.tres" id="4_smehm"]
+[ext_resource type="AudioStream" uid="uid://ccs0wuulvv483" path="res://assets/sounds/death.wav" id="6_tuyoq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kqsmt"]
+size = Vector2(4, 4.666667)
+
+[node name="Player" type="CharacterBody2D" unique_id=559289410]
+scale = Vector2(3, 3)
+script = ExtResource("1_dqkch")
+player_skin_1 = ExtResource("2_tuyoq")
+player_skin_2 = ExtResource("3_fjrip")
+player_skin_3 = ExtResource("4_smehm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1984058781]
+texture_filter = 1
+position = Vector2(0.33335876, 1.3333435)
+scale = Vector2(0.1, 0.1)
+sprite_frames = ExtResource("3_fjrip")
+animation = &"idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=152697059]
+position = Vector2(-5.9604645e-08, 1.3333334)
+shape = SubResource("RectangleShape2D_kqsmt")
+
+[node name="jumpSound" type="AudioStreamPlayer2D" parent="." unique_id=599031609]
+stream = ExtResource("4_fjrip")
+
+[node name="deathSound" type="AudioStreamPlayer2D" parent="." unique_id=717568354]
+stream = ExtResource("6_tuyoq")

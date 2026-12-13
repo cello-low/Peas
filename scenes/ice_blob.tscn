@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c5l7uj1mkuq5t"]
+
+[ext_resource type="Script" uid="uid://d1p0401fvuwnr" path="res://scripts/ice_blob.gd" id="1_mn0d3"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="2_mn0d3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aqw7b"]
+size = Vector2(36, 41)
+
+[node name="iceBlob" type="Area2D" unique_id=1576055858]
+scale = Vector2(0.35257465, 0.35257465)
+script = ExtResource("1_mn0d3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1079968140]
+texture_filter = 1
+sprite_frames = ExtResource("2_mn0d3")
+animation = &"running"
+autoplay = "running"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1348438571]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_aqw7b")
+
+[node name="Timer" type="Timer" parent="." unique_id=2031389402]
+wait_time = 2.0
+autostart = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

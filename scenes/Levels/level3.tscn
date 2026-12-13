@@ -1,0 +1,316 @@
+[gd_scene format=4 uid="uid://ulg6jgnj57wa"]
+
+[ext_resource type="Texture2D" uid="uid://c4j37ghyq0d5f" path="res://assets/Images/background/Blue.png" id="1_2iout"]
+[ext_resource type="Texture2D" uid="uid://cn1r6frwtnavf" path="res://assets/Images/TileMap/BlueTerrain (16x16).png" id="2_2iout"]
+[ext_resource type="PackedScene" uid="uid://dxhik7rakwjsi" path="res://scenes/player.tscn" id="3_55lrb"]
+[ext_resource type="PackedScene" uid="uid://c5l7uj1mkuq5t" path="res://scenes/ice_blob.tscn" id="4_2iout"]
+[ext_resource type="SpriteFrames" uid="uid://6546h8kd6s1i" path="res://enemy_ice_skin.tres" id="5_55lrb"]
+[ext_resource type="Texture2D" uid="uid://dfmwm2hjinsvh" path="res://assets/Images/TileMap/Checkpoint (Flag Idle)(64x64).png" id="5_mdtll"]
+[ext_resource type="AudioStream" uid="uid://d1t2tihxwtj2k" path="res://assets/sounds/level6Music.wav" id="6_2iout"]
+[ext_resource type="SpriteFrames" uid="uid://d2rq81kap1ka6" path="res://enemy_fire_skin.tres" id="6_cpagj"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c3r25"]
+texture = ExtResource("2_2iout")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+17:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:0/0 = 0
+18:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:0/0 = 0
+19:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+17:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.2374563, -8, -3.057598)
+18:2/0 = 0
+18:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.2374563, -8, -3.057598)
+19:2/0 = 0
+19:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.2374563, -8, -3.057598)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:4/0 = 0
+13:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:4/0 = 0
+14:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:4/0 = 0
+15:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+12:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:5/0 = 0
+13:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:5/0 = 0
+14:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:5/0 = 0
+15:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+13:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:6/0 = 0
+14:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:6/0 = 0
+15:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_55lrb"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_c3r25")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6375"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylpj7"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ar5rt"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4rx7"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v6sju"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wtsr7"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erp1l"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61u81"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erhrb"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jsxby"]
+atlas = ExtResource("5_mdtll")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kqsmt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6375")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ylpj7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ar5rt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4rx7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v6sju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wtsr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erp1l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61u81")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erhrb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jsxby")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kqsmt"]
+
+[node name="LevelRoot" type="Node2D" unique_id=798352285]
+scale = Vector2(3, 3)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=187977841]
+texture_filter = 1
+offset_right = 174.66667
+offset_bottom = 319.0
+texture = ExtResource("1_2iout")
+stretch_mode = 1
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=2143553385]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAAAAAAAAAMAAUAAAABAAAAAAANAAQAAAACAAAAAAANAAQAAAADAAAAAAANAAQAAAAEAAAAAAANAAQAAAAFAAAAAAANAAQAAAAGAAAAAAANAAQAAAAHAAAAAAANAAQAAAAIAAAAAAANAAQAAAAJAAAAAAANAAQAAAAAABMAAAAMAAUAAAABABMAAAANAAQAAAACABMAAAANAAQAAAADABMAAAANAAQAAAAEABMAAAANAAQAAAAFABMAAAANAAQAAAAGABMAAAANAAQAAAAHABMAAAANAAQAAAAIABMAAAANAAQAAAAJABMAAAANAAQAAAAKABMAAAAMAAUAAAAAAAEAAAAPAAUAAAAAAAIAAAAPAAUAAAAAAAMAAAAPAAUAAAAAAAQAAAAPAAUAAAAAAAUAAAAPAAUAAAAAAAYAAAAPAAUAAAAAAAcAAAAPAAUAAAAAAAgAAAAPAAUAAAAAAAkAAAAPAAUAAAAAAAoAAAAPAAUAAAAAAAsAAAAPAAUAAAAAAAwAAAAPAAUAAAAAAA0AAAAPAAUAAAAAAA4AAAAPAAUAAAAAAA8AAAAPAAUAAAAAABAAAAAPAAUAAAAAABEAAAAPAAUAAAAAABIAAAAPAAUAAAAKAAEAAAAPAAUAAAAKAAIAAAAPAAUAAAAKAAMAAAAPAAUAAAAKAAQAAAAPAAUAAAAKAAUAAAAPAAUAAAAKAAYAAAAPAAUAAAAKAAcAAAAPAAUAAAAKAAgAAAAPAAUAAAAKAAkAAAAPAAUAAAAKAAoAAAAPAAUAAAAKAAsAAAAPAAUAAAAKAAwAAAAPAAUAAAAKAA0AAAAPAAUAAAAKAA4AAAAPAAUAAAAKAA8AAAAPAAUAAAAKABAAAAAPAAUAAAAKABEAAAAPAAUAAAAKABIAAAAPAAUAAAAKAAAAAAAMAAUAAAAJAAMAAAAOAAQAAAAIAAMAAAAMAAQAAAABABIAAAANAAYAAAACABIAAAAOAAYAAAADABAAAAAPAAUAAAAGAAwAAAAPAAYAAAABABEAAAANAAUAAAACABEAAAAOAAUAAAADAA8AAAAPAAQAAAADABEAAAAPAAYAAAAGAAoAAAAPAAQAAAAGAAsAAAAPAAUAAAAFAAQAAAAPAAQAAAAFAAUAAAAPAAUAAAAFAAYAAAAPAAYAAAAEAAcAAAAMAAUAAAAEAAQAAAAMAAUAAAABAAYAAAAMAAUAAAACAAkAAAAMAAUAAAABAAwAAAAMAAQAAAACAAwAAAANAAQAAAADAAwAAAAOAAQAAAAEABEAAAAMAAQAAAAFABEAAAANAAQAAAAGABEAAAANAAQAAAAHABEAAAAOAAQAAAAGAAcAAAANAAQAAAAHAAcAAAANAAQAAAAIAAcAAAANAAQAAAAJAAcAAAAOAAQAAAAJAAsAAAAOAAQAAAAFAAsAAAAOAAQAAAAFAAcAAAAMAAQAAAAIAAsAAAAMAAQAAAAEAAsAAAAMAAQAAAAJABIAAAAMAAUAAAAIABAAAAAMAAUAAAAJAA4AAAAMAAUAAAAHAA0AAAAMAAUAAAAHAAUAAAAMAAUAAAA=")
+tile_set = SubResource("TileSet_55lrb")
+
+[node name="Player" parent="." unique_id=559289410 instance=ExtResource("3_55lrb")]
+position = Vector2(31.333336, 260)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=2010239394]
+
+[node name="iceBlob" parent="Enemies" unique_id=1576055858 instance=ExtResource("4_2iout")]
+position = Vector2(109.66667, 264)
+enemy_ice_skin = ExtResource("5_55lrb")
+enemy_fire_skin = ExtResource("6_cpagj")
+
+[node name="iceBlob2" parent="Enemies" unique_id=2040818477 instance=ExtResource("4_2iout")]
+position = Vector2(56, 185)
+enemy_ice_skin = ExtResource("5_55lrb")
+enemy_fire_skin = ExtResource("6_cpagj")
+
+[node name="iceBlob3" parent="Enemies" unique_id=386762736 instance=ExtResource("4_2iout")]
+position = Vector2(153, 105)
+enemy_ice_skin = ExtResource("5_55lrb")
+enemy_fire_skin = ExtResource("6_cpagj")
+
+[node name="Flag" type="AnimatedSprite2D" parent="." unique_id=40167645]
+texture_filter = 1
+position = Vector2(148.66669, 29)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_kqsmt")
+autoplay = "default"
+frame = 5
+frame_progress = 0.8971935
+
+[node name="Exit" type="Area2D" parent="." unique_id=773462262]
+position = Vector2(53.666656, 262.00003)
+scale = Vector2(0.92266434, 1.1487725)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=87692728]
+shape = SubResource("RectangleShape2D_kqsmt")
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1508588529]
+process_mode = 3
+stream = ExtResource("6_2iout")
+volume_db = 15.0
+autoplay = true

@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b1kpfx5tla40l"]
+
+[ext_resource type="Texture2D" uid="uid://dinw0y8n7blyb" path="res://assets/Images/Player/Peas_all.png" id="1_gfyi6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_en1gq"]
+atlas = ExtResource("1_gfyi6")
+region = Rect2(144, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jusv2"]
+atlas = ExtResource("1_gfyi6")
+region = Rect2(0, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0588k"]
+atlas = ExtResource("1_gfyi6")
+region = Rect2(96, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvtva"]
+atlas = ExtResource("1_gfyi6")
+region = Rect2(48, 96, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_en1gq")
+}],
+"loop": 1,
+"name": &"dying",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jusv2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0588k")
+}],
+"loop": 1,
+"name": &"jumping",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvtva")
+}],
+"loop": 1,
+"name": &"running",
+"speed": 0.0
+}]

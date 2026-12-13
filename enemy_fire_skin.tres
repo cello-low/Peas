@@ -1,0 +1,25 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d2rq81kap1ka6"]
+
+[ext_resource type="Texture2D" uid="uid://dxtsk85obfvbf" path="res://assets/Images/Player/Fire_water_enemies.png" id="1_hge75"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rrq8n"]
+atlas = ExtResource("1_hge75")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4sj0b"]
+atlas = ExtResource("1_hge75")
+region = Rect2(0, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rrq8n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4sj0b")
+}],
+"loop": 1,
+"name": &"running",
+"speed": 4.0
+}]
